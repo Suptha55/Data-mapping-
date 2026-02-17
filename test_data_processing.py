@@ -1,8 +1,12 @@
 import unittest
 import pandas as pd
 import os
+import logging
+
+logging.disable(logging.CRITICAL)
 
 from data_mapping import generate_mapped_output
+
 
 
 class TestDataMapping(unittest.TestCase):
